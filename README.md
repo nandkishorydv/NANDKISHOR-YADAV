@@ -72,19 +72,7 @@ I love developing software, exploring new technologies and building solutions fo
 <tr>
 <td width="50%">
 
-### ♻️ WASTIFY
 
-**Smart Waste Management & IoT Platform**
-
-A technology-driven platform connecting citizens, waste collectors, NGOs and municipal authorities.
-
-**Key Features**
-- Smart Dustbin Monitoring
-- Waste Fill-Level Detection
-- Weight Monitoring
-- Pickup Management
-- Citizen Complaint System
-- Reward System
 
 **Tech Stack**
 
