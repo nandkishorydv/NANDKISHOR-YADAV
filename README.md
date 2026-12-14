@@ -68,18 +68,6 @@ I love developing software, exploring new technologies and building solutions fo
 
 ## 🚀 FEATURED PROJECTS
 
-<table>
-<tr>
-<td width="50%">
-
-
-
-**Tech Stack**
-
-`React` `Supabase` `ESP32` `IoT`
-
-</td>
-<td width="50%">
 
 ### 📸 VISIONATTENDANCE
 
